@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Secure AI (Local)</title>
+</head>
+<body>
+    <h2>Secure AI – Local Inference</h2>
+
+    <form method="post" action="/infer">
+        <textarea name="prompt" rows="8" cols="80" placeholder="Enter text or code here...">{{ prompt or "" }}</textarea>
+        <br><br>
+        <button type="submit">Run</button>
+    </form>
+
+    {% if output %}
+        <h3>Output</h3>
+        <pre>{{ output }}</pre>
+    {% endif %}
+</body>
+</html>

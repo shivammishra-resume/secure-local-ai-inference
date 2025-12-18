@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Models (downloaded locally)
+models/
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Docker
+*.log
